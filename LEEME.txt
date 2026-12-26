@@ -1,0 +1,27 @@
+IPAL — sitio web inicial
+
+ARCHIVOS
+- index.html: página principal
+- styles.css: estilos y adaptación a móviles
+- cartel-ipal.jpg: cartel facilitado por el partido
+
+PUBLICACIÓN GRATUITA CON GITHUB PAGES
+1. Crear una cuenta gratuita en https://github.com/
+2. Crear un repositorio nuevo llamado: ipal-web
+3. Elegir que sea Public (necesario para GitHub Pages en el plan gratuito).
+4. Subir index.html y styles.css a la raíz del repositorio.
+5. Ir a Settings > Pages.
+6. En "Build and deployment", elegir "Deploy from a branch".
+7. Elegir la rama "main" y la carpeta "/ (root)", y guardar.
+8. GitHub mostrará la dirección pública de la web cuando termine la publicación.
+
+ANTES DE PUBLICAR
+- Verificar que el correo izquierdaporalmeria@yahoo.es y el teléfono 642 552 074 son canales oficiales autorizados para publicación.
+- Revisar y aprobar todos los textos con la dirección del partido.
+- Añadir estatutos, principios, programa y datos históricos verificados.
+- Añadir aviso legal, política de privacidad y política de cookies si se incorporan herramientas que las requieran.
+- No añadir un formulario de afiliación que recoja datos de afiliación política sin asesoramiento sobre protección de datos: estos datos tienen protección reforzada bajo el RGPD.
+- La web actual no recoge datos ni contiene un formulario; los textos pendientes están señalados expresamente.
+
+COSTE
+GitHub Pages ofrece alojamiento gratuito para sitios estáticos en repositorios públicos. Una dirección web propia (dominio) es opcional y normalmente tiene coste.
