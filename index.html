@@ -57,7 +57,7 @@
   </section>
   <footer><p>© 2026 Izquierda por Almería (IPAL).</p></footer>
   <script>
-    const base = ['https://', 'https://github.com'].join('');
+    const base = 'https' + '://' + 'api.' + 'github' + '.com/repos/izquierdaporalmeria/ipal-web/contents/';
     function leer(txt) {
       const m = txt.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
       if (!m) return { d: {}, c: txt };
@@ -70,32 +70,34 @@
     }
     async function cargar() {
       const nBox = document.getElementById('lista-noticias');
-      const rN = await fetch(base + 'noticias');
-      if (rN.ok) {
-        const fs = (await rN.json()).filter(f => f.name.endsWith('.md')).reverse();
-        nBox.innerHTML = fs.length ? '' : '<div class="card"><p>Próximamente nuevos comunicados.</p></div>';
-        for (const f of fs) {
-          const { d, c } = leer(await (await fetch(f.download_url)).text());
-          const img = d.image ? `<img src="${d.image}" class="noticia-img">` : '';
-          nBox.innerHTML += `<div class="card">${img}<small>${d.date || ''}</small><h3>${d.title || ''}</h3><p>${c}</p></div>`;
-        }
-      } else { nBox.innerHTML = '<div class="card"><p>Próximamente nuevos comunicados.</p></div>'; }
+      try {
+        const rN = await fetch(base + 'noticias');
+        if (rN.ok) {
+          const fs = (await rN.json()).filter(f => f.name.endsWith('.md')).reverse();
+          nBox.innerHTML = fs.length ? '' : '<div class="card"><p>Próximamente nuevos comunicados.</p></div>';
+          for (const f of fs) {
+            const { d, c } = leer(await (await fetch(f.download_url)).text());
+            const img = d.image ? `<img src="${d.image}" class="noticia-img">` : '';
+            nBox.innerHTML += `<div class="card">${img}<small>${d.date || ''}</small><h3>${d.title || ''}</h3><p>${c}</p></div>`;
+          }
+        } else { nBox.innerHTML = '<div class="card"><p>Próximamente nuevos comunicados.</p></div>'; }
+      } catch (e) { nBox.innerHTML = '<div class="card"><p>Próximamente nuevos comunicados.</p></div>'; }
 
       const dBox = document.getElementById('lista-documentos');
-      const rD = await fetch(base + 'documentos');
-      if (rD.ok) {
-        const fs = (await rD.json()).filter(f => f.name.endsWith('.md'));
-        dBox.innerHTML = fs.length ? '' : '<div class="card"><p>Documentos en preparación.</p></div>';
-        for (const f of fs) {
-          const { d } = leer(await (await fetch(f.download_url)).text());
-          const btn = d.file ? `<a href="${d.file}" target="_blank" class="btn">📄 Descargar PDF</a>` : '';
-          dBox.innerHTML += `<div class="card"><h3>${d.title || ''}</h3>${btn}</div>`;
-        }
-      } else { dBox.innerHTML = '<div class="card"><p>Documentos en preparación.</p></div>'; }
+      try {
+        const rD = await fetch(base + 'documentos');
+        if (rD.ok) {
+          const fs = (await rD.json()).filter(f => f.name.endsWith('.md'));
+          dBox.innerHTML = fs.length ? '' : '<div class="card"><p>Documentos en preparación.</p></div>';
+          for (const f of fs) {
+            const { d } = leer(await (await fetch(f.download_url)).text());
+            const btn = d.file ? `<a href="${d.file}" target="_blank" class="btn">📄 Descargar PDF</a>` : '';
+            dBox.innerHTML += `<div class="card"><h3>${d.title || ''}</h3>${btn}</div>`;
+          }
+        } else { dBox.innerHTML = '<div class="card"><p>Documentos en preparación.</p></div>'; }
+      } catch (e) { dBox.innerHTML = '<div class="card"><p>Documentos en preparación.</p></div>'; }
     }
     cargar();
   </script>
 </body>
 </html>
-
-
