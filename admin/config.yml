@@ -1,0 +1,21 @@
+backend:
+  name: github
+  repo: izquierdaporalmeria/ipal-web
+  branch: main
+  base_url: https://ipal-admin-auth-dc29.izquierdaporalmeria.workers.dev
+  auth_endpoint: auth
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "noticias"
+    label: "Noticias"
+    folder: "noticias"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Fecha", name: "date", widget: "datetime" }
+      - { label: "Imagen", name: "image", widget: "image", required: false }
+      - { label: "Contenido", name: "body", widget: "markdown" }
