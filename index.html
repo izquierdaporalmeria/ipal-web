@@ -1,132 +1,101 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Izquierda por Almería | IPAL</title>
+  <title>IPAL | Portal Oficial</title>
   <style>
-    :root {
-      --verde: #1b5e20;
-      --verde-claro: #e8f5e9;
-      --texto: #222222;
-      --gris: #f4f6f5;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { color: var(--texto); line-height: 1.6; }
-    a { color: var(--verde); text-decoration: none; }
-    header { background: var(--verde); color: #fff; padding: 1rem 5%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
-    nav a { color: #fff; margin-left: 1rem; font-weight: 500; font-size: 0.95rem; }
-    .hero { background: var(--verde-claro); padding: 3rem 5%; text-align: center; }
-    .hero h1 { font-size: 2rem; color: var(--verde); margin-bottom: 0.8rem; }
-    .hero p { max-width: 650px; margin: 0 auto 1.5rem auto; font-size: 1.1rem; }
-    .cartel { max-width: 100%; width: 550px; height: auto; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-top: 1.5rem; }
-    .btn { display: inline-block; background: var(--verde); color: #fff; padding: 0.8rem 1.5rem; border-radius: 6px; margin: 0.4rem; font-weight: bold; }
-    .btn-secundario { background: #fff; color: var(--verde); border: 2px solid var(--verde); }
-    section { padding: 3rem 5%; max-width: 1000px; margin: auto; }
-    h2 { color: var(--verde); margin-bottom: 1.5rem; border-bottom: 2px solid var(--verde-claro); padding-bottom: 0.5rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--gris); padding: 1.5rem; border-radius: 8px; }
-    .card h3 { color: var(--verde); margin-bottom: 0.5rem; }
-    .badge { display: inline-block; background: #e0e0e0; color: #333; padding: 0.3rem 0.7rem; border-radius: 4px; font-size: 0.85rem; margin-top: 1rem; font-weight: 500; }
-    details { background: var(--gris); padding: 1rem; border-radius: 6px; margin-bottom: 1rem; }
-    summary { font-weight: bold; cursor: pointer; color: var(--verde); }
-    footer { background: #1a1a1a; color: #ccc; text-align: center; padding: 2rem 5%; font-size: 0.9rem; margin-top: 2rem; }
+    :root { --verde: #1b5e20; --claro: #e8f5e9; --gris: #f4f6f5; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body { color: #222; line-height: 1.6; }
+    header { background: var(--verde); color: #fff; padding: 1rem 5%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    nav a { color: #fff; margin-left: 1rem; text-decoration: none; font-weight: 500; }
+    .hero { background: var(--claro); padding: 3rem 5%; text-align: center; }
+    .hero h1 { color: var(--verde); margin-bottom: 0.8rem; }
+    .cartel { max-width: 100%; width: 520px; border-radius: 10px; margin-top: 1.5rem; }
+    .btn { display: inline-block; background: var(--verde); color: #fff; padding: 0.7rem 1.3rem; border-radius: 6px; margin: 0.4rem; text-decoration: none; font-weight: bold; }
+    section { padding: 2.5rem 5%; max-width: 1000px; margin: auto; }
+    h2 { color: var(--verde); margin-bottom: 1.2rem; border-bottom: 2px solid var(--claro); padding-bottom: 0.4rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+    .card { background: var(--gris); padding: 1.4rem; border-radius: 8px; }
+    .noticia-img { width: 100%; height: 190px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem; }
+    footer { background: #1a1a1a; color: #ccc; text-align: center; padding: 2rem; margin-top: 2rem; }
   </style>
 </head>
 <body>
-
   <header>
-    <strong>IPAL · Izquierda por Almería</strong>
+    <strong>IPAL</strong>
     <nav>
-      <a href="#nosotros">Quiénes somos</a>
-      <a href="#ejes">Nuestro proyecto</a>
+      <a href="#nosotros">Organización</a>
+      <a href="#noticias">Noticias</a>
       <a href="#documentos">Documentos</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </header>
-
   <div class="hero">
-    <h1>Izquierda por Almería</h1>
-    <p>Un proyecto político nacido en Almería. Espacio oficial para conocer nuestra trayectoria, propuestas y vías de participación ciudadana.</p>
-    <div>
-      <a href="#contacto" class="btn">Contactar y participar</a>
-      <a href="#ejes" class="btn btn-secundario">Ver propuestas</a>
-    </div>
-    <div>
-      <img src="cartel-ipal.jpg" alt="Cartel informativo de Izquierda por Almería (IPAL)" class="cartel">
-    </div>
+    <h1>Proyecto Provincial</h1>
+    <p>Espacio oficial de información y participación ciudadana.</p>
+    <a href="#contacto" class="btn">Participar</a>
+    <div><img src="cartel-ipal.jpg" alt="Cartel oficial" class="cartel"></div>
   </div>
-
   <section id="nosotros">
     <h2>Quiénes somos</h2>
-    <p><strong>Izquierda por Almería (IPAL)</strong> es una organización política cuyo nombre refleja su compromiso y vínculo directo con nuestra provincia. Nacemos con la vocación de ofrecer un punto de encuentro transparente, cercano y accesible para todas las personas que desean trabajar por el bienestar de Almería.</p>
+    <p>Organización política comprometida con los servicios públicos, el empleo digno y el desarrollo de la provincia.</p>
   </section>
-
-  <section id="ejes">
-    <h2>Nuestro proyecto</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Sanidad y Educación Públicas</h3>
-        <p>Defensa firme de unos servicios públicos de calidad, universales y con recursos suficientes para toda la ciudadanía almeriense.</p>
-      </div>
-      <div class="card">
-        <h3>Empleo y Protección Social</h3>
-        <p>Impulso al trabajo digno, apoyo a las familias trabajadoras y políticas reales de cohesión y seguridad social.</p>
-      </div>
-      <div class="card">
-        <h3>Compromiso con Almería</h3>
-        <p>Mejora de las infraestructuras, equilibrio territorial y atención a las necesidades reales de nuestros municipios.</p>
-      </div>
-    </div>
+  <section id="noticias">
+    <h2>Noticias y Comunicados</h2>
+    <div id="lista-noticias" class="grid"><p>Cargando noticias...</p></div>
   </section>
-
   <section id="documentos">
-    <h2>Transparencia y Documentación</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Principios y Estatutos</h3>
-        <p>Normas internas de funcionamiento, valores y organización democrática de IPAL.</p>
-        <span class="badge">Disponible próximamente</span>
-      </div>
-      <div class="card">
-        <h3>Programa Electoral</h3>
-        <p>Nuestras propuestas detalladas para transformar y mejorar la provincia.</p>
-        <span class="badge">Disponible próximamente</span>
-      </div>
-      <div class="card">
-        <h3>Actividad Pública</h3>
-        <p>Comunicados oficiales, actos públicos y presencia institucional del partido.</p>
-        <span class="badge">Disponible próximamente</span>
-      </div>
-    </div>
+    <h2>Transparencia y Documentos</h2>
+    <div id="lista-documentos" class="grid"><p>Cargando documentos...</p></div>
   </section>
-
   <section id="contacto">
-    <h2>Contacta con IPAL</h2>
-    <p>Si deseas recibir información sobre nuestra actividad o conocer el procedimiento oficial de afiliación, puedes comunicarte directamente a través de nuestros canales oficiales:</p>
-    <div style="margin-top: 1.5rem;">
-      <a href="mailto:izquierdaporalmeria@yahoo.es" class="btn">✉️ izquierdaporalmeria@yahoo.es</a>
-      <a href="tel:+34642552074" class="btn">📞 642 552 074</a>
-    </div>
-    <p style="margin-top: 1rem; font-size: 0.9rem; color: #555;"><em>Por tu seguridad, no envíes documentación sensible sin solicitar antes el canal oficial de afiliación.</em></p>
+    <h2>Contacto</h2>
+    <a href="mailto:izquierdaporalmeria@yahoo.es" class="btn">✉️ Enviar correo</a>
+    <a href="tel:+34642552074" class="btn">📞 642 552 074</a>
   </section>
+  <footer><p>© 2026 Portal Oficial IPAL.</p></footer>
+  <script>
+    const repo = 'izquierdaporalmeria/ipal-web';
+    function leer(txt) {
+      const m = txt.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+      if (!m) return { d: {}, c: txt };
+      const d = {};
+      m[1].split('\n').forEach(l => {
+        const i = l.indexOf(':');
+        if (i > -1) d[l.slice(0, i).trim()] = l.slice(i + 1).trim().replace(/^["']|["']$/g, '');
+      });
+      return { d, c: m[2] };
+    }
+    async function cargar() {
+      const nBox = document.getElementById('lista-noticias');
+      const rN = await fetch(`https://github.com{repo}/contents/noticias`);
+      if (rN.ok) {
+        const fs = (await rN.json()).filter(f => f.name.endsWith('.md')).reverse();
+        nBox.innerHTML = fs.length ? '' : '<div class="card"><p>Próximamente nuevos comunicados.</p></div>';
+        for (const f of fs) {
+          const { d, c } = leer(await (await fetch(f.download_url)).text());
+          const img = d.image ? `<img src="${d.image}" class="noticia-img">` : '';
+          nBox.innerHTML += `<div class="card">${img}<small>${d.date || ''}</small><h3>${d.title || ''}</h3><p>${c}</p></div>`;
+        }
+      } else { nBox.innerHTML = '<div class="card"><p>Próximamente nuevos comunicados.</p></div>'; }
 
-  <section id="legal">
-    <h2>Información Legal</h2>
-    <details>
-      <summary>Aviso Legal (LSSI-CE)</summary>
-      <p style="margin-top: 0.8rem;">En cumplimiento de la Ley 34/2002 (LSSI-CE), se informa que este sitio web es titularidad de la formación política <strong>Izquierda por Almería (IPAL)</strong>, inscrita en el Registro de Partidos Políticos del Ministerio del Interior (NIF y domicilio social disponibles a petición de los interesados a través del correo oficial izquierdaporalmeria@yahoo.es). El uso de esta web tiene carácter meramente informativo.</p>
-    </details>
-    <details>
-      <summary>Política de Privacidad (RGPD)</summary>
-      <p style="margin-top: 0.8rem;">Los datos personales que nos facilites voluntariamente por correo electrónico o teléfono serán tratados por Izquierda por Almería (IPAL) únicamente para atender tus consultas o tramitar solicitudes de información sobre afiliación, conforme al Reglamento General de Protección de Datos (RGPD). No se cederán datos a terceros salvo obligación legal. Puedes ejercer tus derechos de acceso, rectificación o supresión escribiendo a <strong>izquierdaporalmeria@yahoo.es</strong>.</p>
-    </details>
-  </section>
-
-  <footer>
-    <p>© 2026 Izquierda por Almería (IPAL). Información oficial.</p>
-  </footer>
-
+      const dBox = document.getElementById('lista-documentos');
+      const rD = await fetch(`https://github.com{repo}/contents/documentos`);
+      if (rD.ok) {
+        const fs = (await rD.json()).filter(f => f.name.endsWith('.md'));
+        dBox.innerHTML = fs.length ? '' : '<div class="card"><p>Documentos en preparación.</p></div>';
+        for (const f of fs) {
+          const { d } = leer(await (await fetch(f.download_url)).text());
+          const btn = d.file ? `<a href="${d.file}" target="_blank" class="btn">📄 Descargar PDF</a>` : '';
+          dBox.innerHTML += `<div class="card"><h3>${d.title || ''}</h3>${btn}</div>`;
+        }
+      } else { dBox.innerHTML = '<div class="card"><p>Documentos en preparación.</p></div>'; }
+    }
+    cargar();
+  </script>
 </body>
 </html>
 
