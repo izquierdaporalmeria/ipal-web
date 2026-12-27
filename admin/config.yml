@@ -3,7 +3,7 @@ backend:
   repo: izquierdaporalmeria/ipal-web
   branch: main
   base_url: https://ipal-admin-auth-dc29.izquierdaporalmeria.workers.dev
-  auth_endpoint: auth
+  auth_endpoint: /auth
 
 media_folder: "images"
 public_folder: "/images"
