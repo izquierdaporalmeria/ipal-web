@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IPAL | Portal Oficial</title>
+  <title>Izquierda por Almería | IPAL</title>
   <style>
     :root { --verde: #1b5e20; --claro: #e8f5e9; --gris: #f4f6f5; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
@@ -25,7 +24,7 @@
 </head>
 <body>
   <header>
-    <strong>IPAL</strong>
+    <strong>IPAL · Izquierda por Almería</strong>
     <nav>
       <a href="#nosotros">Organización</a>
       <a href="#noticias">Noticias</a>
@@ -34,14 +33,14 @@
     </nav>
   </header>
   <div class="hero">
-    <h1>Proyecto Provincial</h1>
+    <h1>Izquierda por Almería</h1>
     <p>Espacio oficial de información y participación ciudadana.</p>
     <a href="#contacto" class="btn">Participar</a>
     <div><img src="cartel-ipal.jpg" alt="Cartel oficial" class="cartel"></div>
   </div>
   <section id="nosotros">
     <h2>Quiénes somos</h2>
-    <p>Organización política comprometida con los servicios públicos, el empleo digno y el desarrollo de la provincia.</p>
+    <p>Organización política comprometida con los servicios públicos, el empleo digno y el desarrollo de la provincia de Almería.</p>
   </section>
   <section id="noticias">
     <h2>Noticias y Comunicados</h2>
@@ -53,12 +52,12 @@
   </section>
   <section id="contacto">
     <h2>Contacto</h2>
-    <a href="mailto:izquierdaporalmeria@yahoo.es" class="btn">✉️ Enviar correo</a>
+    <a href="mailto:izquierdaporalmeria@yahoo.es" class="btn">✉️ izquierdaporalmeria@yahoo.es</a>
     <a href="tel:+34642552074" class="btn">📞 642 552 074</a>
   </section>
-  <footer><p>© 2026 Portal Oficial IPAL.</p></footer>
+  <footer><p>© 2026 Izquierda por Almería (IPAL).</p></footer>
   <script>
-    const repo = 'izquierdaporalmeria/ipal-web';
+    const base = ['https://', 'https://github.com'].join('');
     function leer(txt) {
       const m = txt.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
       if (!m) return { d: {}, c: txt };
@@ -71,7 +70,7 @@
     }
     async function cargar() {
       const nBox = document.getElementById('lista-noticias');
-      const rN = await fetch(`https://github.com{repo}/contents/noticias`);
+      const rN = await fetch(base + 'noticias');
       if (rN.ok) {
         const fs = (await rN.json()).filter(f => f.name.endsWith('.md')).reverse();
         nBox.innerHTML = fs.length ? '' : '<div class="card"><p>Próximamente nuevos comunicados.</p></div>';
@@ -83,7 +82,7 @@
       } else { nBox.innerHTML = '<div class="card"><p>Próximamente nuevos comunicados.</p></div>'; }
 
       const dBox = document.getElementById('lista-documentos');
-      const rD = await fetch(`https://github.com{repo}/contents/documentos`);
+      const rD = await fetch(base + 'documentos');
       if (rD.ok) {
         const fs = (await rD.json()).filter(f => f.name.endsWith('.md'));
         dBox.innerHTML = fs.length ? '' : '<div class="card"><p>Documentos en preparación.</p></div>';
@@ -98,4 +97,5 @@
   </script>
 </body>
 </html>
+
 
