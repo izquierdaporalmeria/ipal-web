@@ -1,0 +1,34 @@
+media:
+  input: media
+  output: media
+
+content:
+  - name: noticias
+    label: Noticias y Comunicados
+    type: collection
+    path: noticias
+    fields:
+      - name: title
+        label: Titular de la noticia
+        type: string
+      - name: date
+        label: Fecha
+        type: date
+      - name: image
+        label: Foto principal
+        type: image
+      - name: body
+        label: Texto de la noticia
+        type: rich-text
+
+  - name: documentos
+    label: Documentos Oficiales (PDF)
+    type: collection
+    path: documentos
+    fields:
+      - name: title
+        label: Nombre del documento (ej. Estatutos)
+        type: string
+      - name: file
+        label: Archivo PDF
+        type: file
