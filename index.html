@@ -1,125 +1,132 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Información oficial de Izquierda por Almería (IPAL).">
-  <meta name="theme-color" content="#8b1e2d">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Izquierda por Almería | IPAL</title>
-  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --verde: #1b5e20;
+      --verde-claro: #e8f5e9;
+      --texto: #222222;
+      --gris: #f4f6f5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { color: var(--texto); line-height: 1.6; }
+    a { color: var(--verde); text-decoration: none; }
+    header { background: var(--verde); color: #fff; padding: 1rem 5%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+    nav a { color: #fff; margin-left: 1rem; font-weight: 500; font-size: 0.95rem; }
+    .hero { background: var(--verde-claro); padding: 3rem 5%; text-align: center; }
+    .hero h1 { font-size: 2rem; color: var(--verde); margin-bottom: 0.8rem; }
+    .hero p { max-width: 650px; margin: 0 auto 1.5rem auto; font-size: 1.1rem; }
+    .cartel { max-width: 100%; width: 550px; height: auto; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-top: 1.5rem; }
+    .btn { display: inline-block; background: var(--verde); color: #fff; padding: 0.8rem 1.5rem; border-radius: 6px; margin: 0.4rem; font-weight: bold; }
+    .btn-secundario { background: #fff; color: var(--verde); border: 2px solid var(--verde); }
+    section { padding: 3rem 5%; max-width: 1000px; margin: auto; }
+    h2 { color: var(--verde); margin-bottom: 1.5rem; border-bottom: 2px solid var(--verde-claro); padding-bottom: 0.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--gris); padding: 1.5rem; border-radius: 8px; }
+    .card h3 { color: var(--verde); margin-bottom: 0.5rem; }
+    .badge { display: inline-block; background: #e0e0e0; color: #333; padding: 0.3rem 0.7rem; border-radius: 4px; font-size: 0.85rem; margin-top: 1rem; font-weight: 500; }
+    details { background: var(--gris); padding: 1rem; border-radius: 6px; margin-bottom: 1rem; }
+    summary { font-weight: bold; cursor: pointer; color: var(--verde); }
+    footer { background: #1a1a1a; color: #ccc; text-align: center; padding: 2rem 5%; font-size: 0.9rem; margin-top: 2rem; }
+  </style>
 </head>
 <body>
-  <a class="skip" href="#contenido">Ir al contenido</a>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="#inicio" aria-label="IPAL, inicio">
-        <span class="brand-mark">IPAL</span>
-        <span class="brand-name">Izquierda <b>por Almería</b></span>
-      </a>
-      <nav aria-label="Navegación principal">
-        <a href="#partido">El partido</a>
-        <a href="#proyecto">Proyecto</a>
-        <a href="#organizacion">Organización</a>
-        <a class="nav-cta" href="#contacto">Contacto</a>
-      </nav>
-    </div>
+
+  <header>
+    <strong>IPAL · Izquierda por Almería</strong>
+    <nav>
+      <a href="#nosotros">Quiénes somos</a>
+      <a href="#ejes">Nuestro proyecto</a>
+      <a href="#documentos">Documentos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
   </header>
 
-  <main id="contenido">
-    <section class="hero" id="inicio">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow">Partido político · Información oficial</p>
-          <h1>Izquierda por Almería</h1>
-          <p class="lead">IPAL nace en Almería y mantiene en su nombre el vínculo con su origen. Esta web ofrece información sobre la organización, sus documentos y las vías de contacto.</p>
-          <div class="actions">
-            <a class="button button-light" href="#partido">Conoce IPAL</a>
-            <a class="button button-outline" href="#contacto">Contactar</a>
-          </div>
-        </div>
-        <aside class="hero-note">
-          <span class="note-label">IPAL</span>
-          <p>Un espacio digital para consultar información pública del partido y conocer sus canales oficiales de participación.</p>
-        </aside>
-      </div>
-      <div class="wrap poster-feature">
-        <img src="cartel-ipal.jpg" alt="Cartel informativo de Izquierda por Almería (IPAL)">
-      </div>
-    </section>
+  <div class="hero">
+    <h1>Izquierda por Almería</h1>
+    <p>Un proyecto político nacido en Almería. Espacio oficial para conocer nuestra trayectoria, propuestas y vías de participación ciudadana.</p>
+    <div>
+      <a href="#contacto" class="btn">Contactar y participar</a>
+      <a href="#ejes" class="btn btn-secundario">Ver propuestas</a>
+    </div>
+    <div>
+      <img src="cartel-ipal.jpg" alt="Cartel informativo de Izquierda por Almería (IPAL)" class="cartel">
+    </div>
+  </div>
 
-    <section class="section" id="partido">
-      <div class="wrap narrow">
-        <p class="eyebrow dark">Quiénes somos</p>
-        <h2>Un proyecto nacido en Almería</h2>
-        <p>Izquierda por Almería (IPAL) es una organización política cuyo nombre refleja su origen almeriense. El partido quiere disponer de un punto de información accesible para las personas que deseen conocer su trayectoria, sus principios, sus documentos y su actividad.</p>
-        <p><strong>Nota:</strong> los datos históricos, registrales y organizativos deberán completarse y validarse por la dirección del partido antes de publicar la versión definitiva.</p>
-      </div>
-    </section>
+  <section id="nosotros">
+    <h2>Quiénes somos</h2>
+    <p><strong>Izquierda por Almería (IPAL)</strong> es una organización política cuyo nombre refleja su compromiso y vínculo directo con nuestra provincia. Nacemos con la vocación de ofrecer un punto de encuentro transparente, cercano y accesible para todas las personas que desean trabajar por el bienestar de Almería.</p>
+  </section>
 
-    <section class="section section-muted" id="proyecto">
-      <div class="wrap">
-        <p class="eyebrow dark">Información y documentos</p>
-        <h2>Nuestro proyecto</h2>
-        <p class="section-intro">Este espacio se destina a publicar información oficial aprobada por los órganos del partido.</p>
-        <div class="cards">
-          <article class="card">
-            <span class="card-number">01</span>
-            <h3>Principios y estatutos</h3>
-            <p>Consulta de los principios, estatutos y normas internas vigentes.</p>
-            <span class="pending">Documento pendiente de incorporar</span>
-          </article>
-          <article class="card">
-            <span class="card-number">02</span>
-            <h3>Programa y propuestas</h3>
-            <p>Publicación de los programas electorales y propuestas oficiales de IPAL.</p>
-            <span class="pending">Documento pendiente de incorporar</span>
-          </article>
-          <article class="card">
-            <span class="card-number">03</span>
-            <h3>Actividad pública</h3>
-            <p>Información sobre comunicados, actos y actividad institucional del partido.</p>
-            <span class="pending">Contenido pendiente de incorporar</span>
-          </article>
-        </div>
+  <section id="ejes">
+    <h2>Nuestro proyecto</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Sanidad y Educación Públicas</h3>
+        <p>Defensa firme de unos servicios públicos de calidad, universales y con recursos suficientes para toda la ciudadanía almeriense.</p>
       </div>
-    </section>
+      <div class="card">
+        <h3>Empleo y Protección Social</h3>
+        <p>Impulso al trabajo digno, apoyo a las familias trabajadoras y políticas reales de cohesión y seguridad social.</p>
+      </div>
+      <div class="card">
+        <h3>Compromiso con Almería</h3>
+        <p>Mejora de las infraestructuras, equilibrio territorial y atención a las necesidades reales de nuestros municipios.</p>
+      </div>
+    </div>
+  </section>
 
-    <section class="section" id="organizacion">
-      <div class="wrap two-col">
-        <div>
-          <p class="eyebrow dark">Organización</p>
-          <h2>Presencia y participación</h2>
-        </div>
-        <div>
-          <p>La organización podrá publicar aquí sus órganos, responsables territoriales y datos de contacto oficiales, una vez que esa información haya sido confirmada y autorizada para su difusión.</p>
-          <p>Las personas interesadas pueden solicitar información sobre el funcionamiento del partido y los procedimientos oficiales de afiliación a través de los canales de contacto que se indiquen en esta página.</p>
-        </div>
+  <section id="documentos">
+    <h2>Transparencia y Documentación</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Principios y Estatutos</h3>
+        <p>Normas internas de funcionamiento, valores y organización democrática de IPAL.</p>
+        <span class="badge">Disponible próximamente</span>
       </div>
-    </section>
+      <div class="card">
+        <h3>Programa Electoral</h3>
+        <p>Nuestras propuestas detalladas para transformar y mejorar la provincia.</p>
+        <span class="badge">Disponible próximamente</span>
+      </div>
+      <div class="card">
+        <h3>Actividad Pública</h3>
+        <p>Comunicados oficiales, actos públicos y presencia institucional del partido.</p>
+        <span class="badge">Disponible próximamente</span>
+      </div>
+    </div>
+  </section>
 
-    <section class="contact-section" id="contacto">
-      <div class="wrap contact-grid">
-        <div>
-          <p class="eyebrow">Contacto</p>
-          <h2>Contacta con IPAL</h2>
-          <p>Puedes contactar con Izquierda por Almería a través del correo electrónico o teléfono oficial indicados a continuación.</p>
-        </div>
-        <div class="contact-panel">
-          <h3>Medios de contacto</h3>
-          <p><strong>Correo electrónico:</strong><br><a class="contact-link" href="mailto:izquierdaporalmeria@yahoo.es">izquierdaporalmeria@yahoo.es</a></p>
-          <p><strong>Teléfono:</strong><br><a class="contact-link" href="tel:+34642552074">642 552 074</a></p>
-          <p class="small">No envíes por esta web información sensible. Para cualquier procedimiento de afiliación, solicita al partido sus canales y documentación oficiales de forma segura.</p>
-        </div>
-      </div>
-    </section>
-  </main>
+  <section id="contacto">
+    <h2>Contacta con IPAL</h2>
+    <p>Si deseas recibir información sobre nuestra actividad o conocer el procedimiento oficial de afiliación, puedes comunicarte directamente a través de nuestros canales oficiales:</p>
+    <div style="margin-top: 1.5rem;">
+      <a href="mailto:izquierdaporalmeria@yahoo.es" class="btn">✉️ izquierdaporalmeria@yahoo.es</a>
+      <a href="tel:+34642552074" class="btn">📞 642 552 074</a>
+    </div>
+    <p style="margin-top: 1rem; font-size: 0.9rem; color: #555;"><em>Por tu seguridad, no envíes documentación sensible sin solicitar antes el canal oficial de afiliación.</em></p>
+  </section>
+
+  <section id="legal">
+    <h2>Información Legal</h2>
+    <details>
+      <summary>Aviso Legal (LSSI-CE)</summary>
+      <p style="margin-top: 0.8rem;">En cumplimiento de la Ley 34/2002 (LSSI-CE), se informa que este sitio web es titularidad de la formación política <strong>Izquierda por Almería (IPAL)</strong>, inscrita en el Registro de Partidos Políticos del Ministerio del Interior (NIF y domicilio social disponibles a petición de los interesados a través del correo oficial izquierdaporalmeria@yahoo.es). El uso de esta web tiene carácter meramente informativo.</p>
+    </details>
+    <details>
+      <summary>Política de Privacidad (RGPD)</summary>
+      <p style="margin-top: 0.8rem;">Los datos personales que nos facilites voluntariamente por correo electrónico o teléfono serán tratados por Izquierda por Almería (IPAL) únicamente para atender tus consultas o tramitar solicitudes de información sobre afiliación, conforme al Reglamento General de Protección de Datos (RGPD). No se cederán datos a terceros salvo obligación legal. Puedes ejercer tus derechos de acceso, rectificación o supresión escribiendo a <strong>izquierdaporalmeria@yahoo.es</strong>.</p>
+    </details>
+  </section>
 
   <footer>
-    <div class="wrap footer-inner">
-      <div><strong>Izquierda por Almería · IPAL</strong><br><span>Información oficial</span></div>
-      <div class="footer-links"><a href="#inicio">Volver arriba ↑</a></div>
-      <p class="legal">© <span id="year">2026</span> Izquierda por Almería. Los contenidos de esta web deben ser revisados y aprobados por el partido antes de su publicación definitiva.</p>
-    </div>
+    <p>© 2026 Izquierda por Almería (IPAL). Información oficial.</p>
   </footer>
+
 </body>
 </html>
+
