@@ -1,5 +1,5 @@
 ---
-title: LA EDUCACION PUBLICA ES LO PRIMERO PARA NUESTRO PAIS.
+title: LA AGRICULTURA DE ALMERIA PERJUDICADA EN TODO SUS SENTIDO.
 date: 2026-12-28
 ---
-para nosotros defender y brindar la educacion publica mas eficiente, más rentable, más segura, y con mayor flesxibilidad para los alumnados y profesorado y no dejar escapar a nuestros profesionales que tengan que desplazarse fuera de su familia y de su ciudad buscando mejores oportunidades en su trabajo, pues proponemos mejores contratos decente y sin letra pequeña, mas flexible para los profesores y sueldos dignos como sus contratos.
+otro septor que se ve gravemente perjudicada es la agricultura, los bajos precios el elevado coste en el transporte, en impuestos del cual en muchas ocasiones llegan a perder dinero en su productos que tan cariñosamente estan todo el año creando para nosotros, recordamos el tiempo de la pandemia del COVI19 en su confinamiento, los agricultores y transportistas ahi estaban para darnos tos aquellos prooductos que necesitabamos y era necesario, ¿creeis que tenemos que darle la espalda a esos eroes? pues creo que no, tenemos que ayudarlo y alavarlo por sus labores realizadas cuando lo necesitabamos, ahora tenemos que darle nuestro apoyo.
