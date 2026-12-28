@@ -74,9 +74,8 @@
   <!-- 1. FORMULARIO DE CONTACTO -->
   <div id="form-contacto" style="background: #f9f9f9; padding: 25px; border-radius: 8px; border: 1px solid #ddd;">
     <h3 style="margin-top: 0; color: #b71c1c;">Envíanos tu consulta o propuesta</h3>
-    <!-- ESCRIBE /izquierdaporalmeria@yahoo.es DESPUÉS DE .co DENTRO DE LAS COMILLAS -->
-    <form action="https://formsubmit.co/izquierdaporalmeria@yahoo.es" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
-      <input type="hidden" name="_subject" value="Nueva consulta desde la web de IPAL">
+    <form action="https://formspree.io" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <input type="hidden" name="tipo_formulario" value="Consulta de Contacto">
       <input type="text" name="nombre" placeholder="Nombre y apellidos *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <input type="email" name="email" placeholder="Correo electrónico *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <input type="text" name="asunto" placeholder="Asunto" style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
@@ -92,9 +91,8 @@
   <div id="form-afiliacion" style="display: none; background: #f9f9f9; padding: 25px; border-radius: 8px; border: 1px solid #ddd;">
     <h3 style="margin-top: 0; color: #b71c1c;">Ficha de Afiliación a IPAL</h3>
     <p style="font-size: 0.9em; color: #555;">Únete activamente a nuestra organización. Tras enviar tus datos nos pondremos en contacto contigo.</p>
-    <!-- ESCRIBE /izquierdaporalmeria@yahoo.es DESPUÉS DE .co DENTRO DE LAS COMILLAS -->
-    <form action="https://formsubmit.co/izquierdaporalmeria@yahoo.es" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
-      <input type="hidden" name="_subject" value="Nueva solicitud de AFILIACIÓN - IPAL">
+    <form action="https://formspree.io" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <input type="hidden" name="tipo_formulario" value="Solicitud de Afiliación">
       <input type="text" name="nombre_completo" placeholder="Nombre y apellidos *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <div style="display: flex; gap: 10px; flex-wrap: wrap;">
         <input type="text" name="dni" placeholder="DNI / NIE *" required style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
@@ -125,6 +123,7 @@
     });
   }
 </script>
+
 
 
 
