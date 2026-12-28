@@ -55,13 +55,12 @@
     <a href="mailto:izquierdaporalmeria@yahoo.es" class="btn">✉️ izquierdaporalmeria@yahoo.es</a>
     <a href="tel:+34642552074" class="btn">📞 642 552 074</a>
   </section>
-  <!-- SECCIÓN CONTACTO Y AFILIACIÓN - IPAL -->
+ <!-- SECCIÓN CONTACTO Y AFILIACIÓN - IPAL -->
 <section id="participa-ipal" style="max-width: 800px; margin: 40px auto; padding: 20px; font-family: system-ui, -apple-system, sans-serif; color: #222;">
   
   <h2 style="text-align: center; color: #b71c1c; margin-bottom: 10px;">Participa y Colabora con IPAL</h2>
   <p style="text-align: center; color: #555; margin-bottom: 25px;">Elige si quieres enviarnos una consulta o afiliarte a nuestra organización.</p>
 
-  <!-- Botones de navegación (Pestañas) -->
   <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 25px;">
     <button onclick="mostrarFormulario('contacto')" id="btn-contacto" style="padding: 12px 24px; border: none; border-radius: 6px; background: #b71c1c; color: white; font-weight: bold; cursor: pointer;">
       ✉️ Contacto
@@ -74,9 +73,10 @@
   <!-- 1. FORMULARIO DE CONTACTO -->
   <div id="form-contacto" style="background: #f9f9f9; padding: 25px; border-radius: 8px; border: 1px solid #ddd;">
     <h3 style="margin-top: 0; color: #b71c1c;">Envíanos tu consulta o propuesta</h3>
-    <!-- ESCRIBE /izquierdaporalmeria@yahoo.es DESPUÉS DE .co DENTRO DE LAS COMILLAS -->
-    <form action="https://formsubmit.co/izquierdaporalmeria@yahoo.es" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
-      <input type="hidden" name="_subject" value="Nueva consulta desde la web de IPAL">
+    <form action="https://web3forms.com" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <!-- PEGA TU CLAVE DE WEB3FORMS AQUÍ ABAJO -->
+      <input type="hidden" name="access_key" value="PEGA_AQUI_TU_CLAVE">
+      <input type="hidden" name="subject" value="Nueva consulta desde la web de IPAL">
       <input type="text" name="nombre" placeholder="Nombre y apellidos *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <input type="email" name="email" placeholder="Correo electrónico *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <input type="text" name="asunto" placeholder="Asunto" style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
@@ -92,9 +92,10 @@
   <div id="form-afiliacion" style="display: none; background: #f9f9f9; padding: 25px; border-radius: 8px; border: 1px solid #ddd;">
     <h3 style="margin-top: 0; color: #b71c1c;">Ficha de Afiliación a IPAL</h3>
     <p style="font-size: 0.9em; color: #555;">Únete activamente a nuestra organización. Tras enviar tus datos nos pondremos en contacto contigo.</p>
-    <!-- ESCRIBE /izquierdaporalmeria@yahoo.es DESPUÉS DE .co DENTRO DE LAS COMILLAS -->
-    <form action="https://formsubmit.co/izquierdaporalmeria@yahoo.es" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
-      <input type="hidden" name="_subject" value="Nueva solicitud de AFILIACIÓN - IPAL">
+    <form action="https://web3forms.com" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <!-- PEGA TU MISMA CLAVE DE WEB3FORMS AQUÍ ABAJO -->
+      <input type="hidden" name="access_key" value="PEGA_AQUI_TU_CLAVE">
+      <input type="hidden" name="subject" value="Nueva solicitud de AFILIACIÓN - IPAL">
       <input type="text" name="nombre_completo" placeholder="Nombre y apellidos *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <div style="display: flex; gap: 10px; flex-wrap: wrap;">
         <input type="text" name="dni" placeholder="DNI / NIE *" required style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
@@ -114,7 +115,6 @@
 
 </section>
 
-<!-- SCRIPT PARA CAMBIAR ENTRE PESTAÑAS -->
 <script>
   function mostrarFormulario(tipo) {
     const secciones = ['contacto', 'afiliacion'];
@@ -126,6 +126,7 @@
     });
   }
 </script>
+
 
   <footer><p>© 2026 Izquierda por Almería (IPAL).</p></footer>
   <script>
