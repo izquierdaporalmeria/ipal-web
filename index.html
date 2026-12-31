@@ -67,7 +67,7 @@
   <!-- Pestañas -->
   <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 25px;">
     <button onclick="mostrarFormulario('contacto')" id="btn-contacto" style="padding: 12px 24px; border: none; border-radius: 6px; background: #b71c1c; color: white; font-weight: bold; cursor: pointer;">
-      ✉️ Contacto
+  ✉️ Contacto
     </button>
     <button onclick="mostrarFormulario('afiliacion')" id="btn-afiliacion" style="padding: 12px 24px; border: 1px solid #b71c1c; border-radius: 6px; background: white; color: #b71c1c; font-weight: bold; cursor: pointer;">
       ✊ Afíliate
@@ -83,8 +83,8 @@
       <input type="email" name="email" placeholder="Correo electrónico *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <input type="text" name="asunto" placeholder="Asunto" style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <textarea name="mensaje" rows="4" placeholder="Escribe aquí tu mensaje *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
-      <label style="font-size: 0.85em; color: #444;">
-        <input type="checkbox" required> Acepto la política de privacidad y el tratamiento de mis datos por Izquierda por Almería (IPAL) para responder a esta consulta.
+      <label style="font-size: 0.85em; color: #444; text-align: left; display: block;">
+        <input type="checkbox" required> Acepto la <a href="media/politica-privacidad-ipal.pdf" target="_blank" style="color: #b71c1c; text-decoration: underline;">política de privacidad</a> y el tratamiento de mis datos por Izquierda por Almería (IPAL) para responder a esta consulta.
       </label>
       <button type="submit" style="padding: 12px; background: #b71c1c; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">Enviar mensaje</button>
     </form>
@@ -101,28 +101,22 @@
         <input type="text" name="dni" placeholder="DNI / NIE *" required style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
         <input type="date" name="fecha_nacimiento" required style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px;" title="Fecha de nacimiento">
       </div>
-      <input type="text" name="direccion" placeholder="Dirección completa y Municipio (Almería) *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+      <input type="text" name="direccion" placeholder="Dirección completa y Municipio *" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       <div style="display: flex; gap: 10px; flex-wrap: wrap;">
         <input type="tel" name="telefono" placeholder="Teléfono móvil *" required style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
         <input type="email" name="email" placeholder="Correo electrónico *" required style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
       </div>
-        <label style="font-size: 0.85em; color: #444; text-align: left; display: block;">
+      <label style="font-size: 0.85em; color: #444; text-align: left; display: block;">
         <input type="checkbox" required> Soy mayor de 18 años y acepto los Estatutos y la <a href="media/politica-privacidad-ipal.pdf" target="_blank" style="color: #b71c1c; text-decoration: underline;">política de privacidad (RGPD)</a> de IPAL.
       </label>
       <button type="submit" style="padding: 12px; background: #b71c1c; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">Solicitar afiliación</button>
- 
-
-
-
-  <input type="checkbox" required> Acepto la <a href="media/politica-privacidad-ipal.pdf" target="_blank" style="color: #b71c1c; text-decoration: underline;">política de privacidad</a> y el tratamiento de mis datos por IPAL para atender esta consulta.
-</label>
-
-      <button type="submit" style="padding: 12px; background: #b71c1c; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">Solicitar afiliación</button>
     </form>
   </div>
+
   <div id="donaciones-ipal" style="margin-top: 30px; background: #fff; padding: 25px; border-radius: 8px; border: 1px solid #ddd; text-align: center;">
     <h3 style="margin-top: 0; color: #1b5e20;">Pago de Afiliados, Abonados y Donaciones</h3>
     <p style="font-size: 0.95em; color: #444; margin-bottom: 15px;">
+
       Realiza el pago de tu cuota o donación mediante transferencia bancaria:
     </p>
     <div style="background: #f4f6f5; padding: 16px; border-radius: 6px; border: 1px dashed #1b5e20; margin-bottom: 15px;">
