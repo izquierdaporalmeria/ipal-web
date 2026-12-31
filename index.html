@@ -148,11 +148,11 @@
 
 
 
-  <footer><p>© 2026 Izquierda por Almería (IPAL).</p></footer>
+<footer><p>© 2026 Izquierda por Almería (IPAL).</p></footer>
   <script>
     const base = 'https' + '://' + 'api.' + 'github' + '.com/repos/izquierdaporalmeria/ipal-web/contents/';
     function leer(txt) {
-      const m = txt.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+      const m = txt.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
       if (!m) return { d: {}, c: txt };
       const d = {};
       m[1].split('\n').forEach(l => {
@@ -161,16 +161,24 @@
       });
       return { d, c: m[2] };
     }
+    function limpiarRuta(ruta) {
+      if (!ruta) return '';
+      let limpia = ruta.replace(/^\/+/, '');
+      if (!limpia.startsWith('http') && !limpia.startsWith('media/')) {
+        limpia = 'media/' + limpia;
+      }
+      return encodeURI(limpia);
+    }
     async function cargar() {
       const nBox = document.getElementById('lista-noticias');
       try {
-        const rN = await fetch(base + 'noticias');
+        const rN = await fetch(base + 'noticias?t=' + Date.now());
         if (rN.ok) {
           const fs = (await rN.json()).filter(f => f.name.endsWith('.md')).reverse();
           nBox.innerHTML = fs.length ? '' : '<div class="card"><p>Próximamente nuevos comunicados.</p></div>';
           for (const f of fs) {
             const { d, c } = leer(await (await fetch(f.download_url)).text());
-            const img = d.image ? `<img src="${d.image}" class="noticia-img">` : '';
+            const img = d.image ? `<img src="${limpiarRuta(d.image)}" class="noticia-img">` : '';
             nBox.innerHTML += `<div class="card">${img}<small>${d.date || ''}</small><h3>${d.title || ''}</h3><p>${c}</p></div>`;
           }
         } else { nBox.innerHTML = '<div class="card"><p>Próximamente nuevos comunicados.</p></div>'; }
@@ -178,13 +186,14 @@
 
       const dBox = document.getElementById('lista-documentos');
       try {
-        const rD = await fetch(base + 'documentos');
+        const rD = await fetch(base + 'documentos?t=' + Date.now());
         if (rD.ok) {
           const fs = (await rD.json()).filter(f => f.name.endsWith('.md'));
           dBox.innerHTML = fs.length ? '' : '<div class="card"><p>Documentos en preparación.</p></div>';
           for (const f of fs) {
             const { d } = leer(await (await fetch(f.download_url)).text());
-            const btn = d.file ? `<a href="${d.file}" target="_blank" class="btn">📄 Descargar PDF</a>` : '';
+            const rutaPdf = limpiarRuta(d.file);
+            const btn = rutaPdf ? `<a href="${rutaPdf}" target="_blank" class="btn">📄 Descargar PDF</a>` : '';
             dBox.innerHTML += `<div class="card"><h3>${d.title || ''}</h3>${btn}</div>`;
           }
         } else { dBox.innerHTML = '<div class="card"><p>Documentos en preparación.</p></div>'; }
@@ -192,5 +201,6 @@
     }
     cargar();
   </script>
+
 </body>
 </html>
