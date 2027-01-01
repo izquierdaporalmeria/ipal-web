@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa Político | Izquierda por Almería - Ámbito Nacional (IPAL)</title>
+  <style>
+    :root {
+      --verde-oscuro: #1B4D2B;
+      --verde-principal: #2E8B57;
+      --verde-claro: #E8F5E9;
+      --verde-suave: #F4F9F5;
+      --texto-oscuro: #1f2922;
+      --texto-gris: #4a5a4f;
+      --blanco: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--verde-suave);
+      color: var(--texto-oscuro);
+      line-height: 1.6;
+    }
+
+    /* Barra de navegación superior */
+    .ipal-nav {
+      background-color: #143a20;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .ipal-nav a {
+      color: var(--blanco);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .ipal-nav a:hover {
+      color: #A8E6CF;
+    }
+
+    /* Cabecera */
+    .ipal-header {
+      background: linear-gradient(135deg, var(--verde-oscuro) 0%, var(--verde-principal) 100%);
+      color: var(--blanco);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      border-bottom: 5px solid #143a20;
+    }
+
+    .ipal-logo-wrap {
+      background-color: var(--blanco);
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .ipal-logo-wrap img {
+      width: 115px;
+      height: auto;
+      display: block;
+    }
+
+    .ipal-badge {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 0.85rem auto;
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 0.35rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .ipal-header h1 {
+      font-size: 2.1rem;
+      margin-bottom: 0.65rem;
+      line-height: 1.2;
+    }
+
+    .ipal-header p {
+      font-size: 1.1rem;
+      max-width: 750px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+
+    /* Contenedor Principal */
+    .ipal-container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Presentación */
+    .ipal-intro {
+      background-color: var(--blanco);
+      border-left: 6px solid var(--verde-principal);
+      padding: 1.75rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      margin-bottom: 2.5rem;
+    }
+
+    .ipal-intro h2 {
+      color: var(--verde-oscuro);
+      margin-bottom: 0.75rem;
+      font-size: 1.4rem;
+    }
+
+    /* Tarjetas de Ejes Programáticos */
+    .ipal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .ipal-card {
+      background-color: var(--blanco);
+      border-radius: 8px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      border-top: 4px solid var(--verde-principal);
+    }
+
+    .ipal-card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .ipal-num {
+      background-color: var(--verde-principal);
+      color: var(--blanco);
+      font-weight: bold;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ipal-card h3 {
+      color: var(--verde-oscuro);
+      font-size: 1.25rem;
+    }
+
+    .ipal-lead {
+      font-style: italic;
+      color: var(--texto-gris);
+      margin-bottom: 1rem;
+      font-size: 0.98rem;
+    }
+
+    .ipal-list {
+      padding-left: 1.25rem;
+    }
+
+    .ipal-list > li {
+      margin-bottom: 0.75rem;
+    }
+
+    .ipal-list strong {
+      color: var(--verde-oscuro);
+    }
+
+    .ipal-sublist {
+      margin-top: 0.5rem;
+      padding-left: 1.25rem;
+      list-style-type: circle;
+    }
+
+    .ipal-sublist li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* Pie de página */
+    .ipal-footer {
+      background-color: var(--verde-oscuro);
+      color: var(--blanco);
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+
+    .ipal-footer a {
+      color: #A8E6CF;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .ipal-header h1 {
+        font-size: 1.65rem;
+      }
+      .ipal-card {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="ipal-nav">
+    <a href="index.html">← Volver a la página principal de IPAL</a>
+    <a href="index.html#participa">Afíliate o participa</a>
+  </nav>
+
+  <header class="ipal-header">
+    <div class="ipal-logo-wrap">
+      <img src="logo-ipal.png" alt="Logotipo oficial Izquierda por Almería - IPAL">
+    </div>
+    <div class="ipal-badge">Programa Político Oficial · IPAL</div>
+    <h1>Izquierda por Almería - Ámbito Nacional</h1>
+    <p>Por los servicios públicos, el empleo digno, las libertades y la cohesión de toda España.</p>
+  </header>
+
+  <main class="ipal-container">
+    <section class="ipal-intro">
+      <h2>Presentación</h2>
+      <p><strong>Izquierda por Almería - Ámbito Nacional</strong> nace con el compromiso firme de defender los intereses de la mayoría social de nuestro país. Partiendo de nuestra identidad y compromiso con las tierras históricamente olvidadas, trabajamos por una España cohesionada, justa, libre y sostenible, donde el progreso económico no deje atrás a las personas ni destruya nuestro entorno.</p>
+    </section>
+
+    <div class="ipal-grid">
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">1</span>
+          <h3>Blindaje y Mejora de los Servicios Públicos</h3>
+        </div>
+        <p class="ipal-lead">Garantía de la igualdad de oportunidades, vivas donde vivas dentro del territorio nacional.</p>
+        <ul class="ipal-list">
+          <li><strong>Sanidad Pública, universal y de calidad:</strong> Refuerzo presupuestario de la Atención Primaria, reducción drástica de listas de espera, blindaje frente a privatizaciones y urgencias 24 horas en el medio rural.</li>
+          <li><strong>Educación Pública e inclusiva:</strong> Inversión en la media europea, climatización de aulas, ampliación de FP pública y sistema robusto de becas y transporte escolar gratuito.</li>
+          <li><strong>Pensiones y Dependencia:</strong> Blindaje constitucional del poder adquisitivo de las pensiones al IPC y agilización del Sistema de Dependencia dignificando a sus profesionales.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">2</span>
+          <h3>Empleo Digno y Modelo Productivo Sostenible</h3>
+        </div>
+        <p class="ipal-lead">Superar la precariedad y construir un tejido productivo moderno, estable y bien remunerado.</p>
+        <ul class="ipal-list">
+          <li><strong>Derechos laborales y salarios justos:</strong> Subida sostenida del SMI, reducción de la jornada laboral sin pérdida salarial, refuerzo de la Inspección de Trabajo y cumplimiento estricto de convenios.</li>
+          <li><strong>Reindustrialización verde y soberanía económica:</strong> Industria limpia de alto valor añadido, apoyo al cooperativismo y pymes, autoconsumo y comunidades energéticas locales.</li>
+          <li><strong>Turismo sostenible y equilibrado:</strong> Regulación estatal de pisos turísticos para frenar la gentrificación y apuesta por un modelo desestacionalizado.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">3</span>
+          <h3>Cohesión Territorial, Infraestructuras y Transición Ecológica</h3>
+        </div>
+        <p class="ipal-lead">Acabar con las desigualdades entre territorios y gestionar con responsabilidad nuestros recursos naturales.</p>
+        <ul class="ipal-list">
+          <li><strong>Movilidad sostenible y vertebración ferroviaria:</strong> Inversión prioritaria en tren convencional y cercanías, finalización de los corredores Mediterráneo y Atlántico y transporte público asequible.</li>
+          <li><strong>Gestión pública y sostenible del agua:</strong> El agua como derecho humano y bien público, modernización de regadíos, desaladoras con renovables y protección de acuíferos.</li>
+          <li><strong>Pacto de Estado contra la despoblación:</strong> Servicios básicos garantizados por ley en el medio rural, internet de alta velocidad e incentivos al relevo generacional.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">4</span>
+          <h3>Derecho a la Vivienda y Justicia Fiscal</h3>
+        </div>
+        <p class="ipal-lead">Nadie debería destinar más del 30 % de sus ingresos a pagar un techo.</p>
+        <ul class="ipal-list">
+          <li><strong>Parque público de vivienda:</strong> Creación de vivienda pública en alquiler social movilizando pisos vacíos de grandes tenedores y bancos, y topes al alquiler en zonas tensionadas.</li>
+          <li><strong>Suministros básicos garantizados:</strong> Prohibición legal de cortes de luz, agua y gas a familias vulnerables y reforma del mercado eléctrico.</li>
+          <li><strong>Justicia fiscal:</strong> Reforma progresiva para que aporten más quienes más tienen, lucha contra el fraude fiscal y armonización tributaria.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">5</span>
+          <h3>Igualdad Real y Derechos Sociales</h3>
+        </div>
+        <p class="ipal-lead">Eliminar cualquier forma de discriminación y garantizar la igualdad efectiva.</p>
+        <ul class="ipal-list">
+          <li><strong>Igualdad entre mujeres y hombres:</strong> Fin de la brecha salarial, permisos parentales igualitarios y refuerzo integral contra las violencias machistas.</li>
+          <li><strong>Derechos y diversidad:</strong> Defensa firme de los derechos LGTBI+, inclusión activa de personas con discapacidad y accesibilidad universal.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">6</span>
+          <h3>Juventud con Futuro</h3>
+        </div>
+        <p class="ipal-lead">Oportunidades reales para desarrollar un proyecto de vida sin verse forzada a emigrar.</p>
+        <ul class="ipal-list">
+          <li><strong>Emancipación y empleo juvenil:</strong> Planes contra el paro juvenil, prohibición de prácticas no remuneradas (falsos becarios) y cuotas de vivienda pública en alquiler asequible.</li>
+          <li><strong>Salud mental y bienestar:</strong> Plan nacional con incremento urgente de psicólogos y psiquiatras en la sanidad pública y centros educativos.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">7</span>
+          <h3>Cultura como Bien Público y Derecho Universal</h3>
+        </div>
+        <p class="ipal-lead">Motor de pensamiento crítico, cohesión social y desarrollo al alcance de toda la ciudadanía.</p>
+        <ul class="ipal-list">
+          <li><strong>Acceso democrático:</strong> Descentralización de bibliotecas, teatros, cine y actividades artísticas hacia todos los municipios y barrios.</li>
+          <li><strong>Dignificación del sector:</strong> Desarrollo pleno del Estatuto del Artista, apoyo a la creación independiente y defensa del patrimonio histórico y natural.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">8</span>
+          <h3>Regeneración Democrática, Libertades y Reforma Electoral</h3>
+        </div>
+        <p class="ipal-lead">Instituciones transparentes, igualdad entre fuerzas políticas y respeto absoluto a las libertades civiles.</p>
+        <ul class="ipal-list">
+          <li><strong>Derogación de la «Ley Mordaza»:</strong> Eliminación inmediata de la Ley de Seguridad Ciudadana para restaurar los derechos de reunión, manifestación y libertad de expresión.</li>
+          <li><strong>Reforma de la Ley Electoral (LOREG):</strong>
+            <ul class="ipal-sublist">
+              <li><strong>Supresión de avales:</strong> Eliminación de la recogida de firmas exigida a partidos extraparlamentarios para concurrir a elecciones.</li>
+              <li><strong>Sedes electrónicas electorales:</strong> Implantación obligatoria de sedes electrónicas unificadas en todas las Juntas Electorales para trámites y candidaturas telemáticas.</li>
+              <li><strong>Proporcionalidad del voto:</strong> Reforma del reparto de escaños para garantizar un valor justo a cada voto.</li>
+            </ul>
+          </li>
+          <li><strong>Transparencia y participación:</strong> Publicación en tiempo real de contratos públicos, fin de las «puertas giratorias» y consultas ciudadanas vinculantes.</li>
+        </ul>
+      </article>
+
+      <article class="ipal-card">
+        <div class="ipal-card-header">
+          <span class="ipal-num">9</span>
+          <h3>Política Exterior de Paz, Soberanía y Solidaridad</h3>
+        </div>
+        <p class="ipal-lead">Una voz propia, independiente y comprometida con los derechos humanos.</p>
+        <ul class="ipal-list">
+          <li><strong>Cultura de paz y multilateralismo:</strong> Resolución diplomática de conflictos, freno al gasto militar desmedido y fortalecimiento de la ONU.</li>
+          <li><strong>Derechos humanos y cooperación:</strong> Destinar el 0,7 % del PIB a Ayuda Oficial al Desarrollo, defensa del Derecho Internacional Humanitario y vías migratorias legales y seguras.</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="ipal-footer">
+    <p><strong>Izquierda por Almería - Ámbito Nacional (IPAL)</strong></p>
+    <p>Contacto: <a href="mailto:izquierdaporalmeria@yahoo.es">izquierdaporalmeria@yahoo.es</a> · Teléfono: 642 552 074</p>
+  </footer>
+
+</body>
+</html>
